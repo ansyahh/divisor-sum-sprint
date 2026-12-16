@@ -113,6 +113,8 @@ def sigma(x, cache):
     hit = cache.get(x)
     if hit is not None:
         return hit
+    if x < 2:
+        return 1
     facs = []
     factor_into(x, facs)
     facs.sort()
